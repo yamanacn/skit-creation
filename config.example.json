@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "project": {
+    "name": "你的项目名称",
+    "worldview_file": "worldview.md",
+    "character_file": "characters.md",
+    "author_persona": ".kiro/author_persona.md",
+    "writing_style": ".kiro/writing_style.md"
+  },
+  "paths": {
+    "characters": "characters/",
+    "boss": "characters/BOSS/",
+    "scripts": "scripts/",
+    "scenes": "scenes/",
+    "actions": "actions/",
+    "vfx": "vfx/",
+    "dialogues": "dialogues/",
+    "visual_guides": "visual_guides/",
+    "prompts": "prompts/"
+  },
+  "rules": {
+    "max_dialogue_length": 20,
+    "max_battle_dialogue_length": 10,
+    "duration_to_words": {
+      "150": 1000,
+      "180": 1200
+    }
+  }
+}

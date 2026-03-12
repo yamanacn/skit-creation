@@ -1,0 +1,112 @@
+# Screenplay Workflow - Git Ignore File
+
+# ============================================
+# 项目特定配置和内容（不应分发）
+# ============================================
+
+# 项目配置
+config.json
+
+# 世界观和角色设定（项目特定）
+worldview*.md
+*角色*.md
+
+# 角色详细信息
+characters/
+
+# 剧本输出
+scripts/
+
+# 制作管线输出
+scenes/
+actions/
+vfx/
+dialogues/
+visual_guides/
+prompts/
+
+# 参考资料
+references/
+
+# ============================================
+# 临时文件和工作文件
+# ============================================
+
+# Python 临时脚本
+*.py
+*.pyc
+__pycache__/
+
+# 临时文本文件
+temp_*.txt
+temp_*.md
+*.tmp
+
+# 测试文件
+test_*.py
+test_*.txt
+
+# 日志文件
+*.log
+
+# ============================================
+# 系统和编辑器文件
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# 备份文件
+# ============================================
+
+*.bak
+*.backup
+*_backup.*
+*_old.*
+
+# ============================================
+# 其他
+# ============================================
+
+# Node modules (如果有前端工具)
+node_modules/
+
+# Python 虚拟环境
+venv/
+env/
+.env
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
